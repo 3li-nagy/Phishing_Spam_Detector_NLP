@@ -1,0 +1,167 @@
+════════════════════════════════════════════════════════════
+Email 1 - Phishing (Bank Alert)
+════════════════════════════════════════════════════════════
+Subject: Urgent Security Alert - Action Required
+
+Dear Valued Customer,
+
+We detected suspicious login attempts on your account from an unknown device.
+
+To secure your account, please verify your information immediately:
+
+https://bank-security-verification.com/login
+
+Failure to verify within 24 hours may result in account suspension.
+
+Thank you,
+Security Team
+National Bank
+
+
+════════════════════════════════════════════════════════════
+Email 2 - Ham (Meeting Reminder)
+════════════════════════════════════════════════════════════
+Subject: Team Meeting Tomorrow
+
+Hi everyone,
+
+Quick reminder: our weekly stand-up is tomorrow at 11 AM in Conference Room 3.
+
+Agenda attached.
+
+Please let me know if you can't make it.
+
+Thanks!
+Mohamed
+Project Lead
+
+
+════════════════════════════════════════════════════════════
+Email 3 - Spam (Lottery Win)
+════════════════════════════════════════════════════════════
+Subject: YOU WON £850,000 IN UK LOTTERY!
+
+Congratulations!!!
+
+Your email has won £850,000 in the UK National Lottery.
+
+To claim your prize, reply with your details or visit:
+
+http://uk-lottery-claim.com
+
+Hurry! Offer valid for 7 days only.
+
+UK Lottery Team
+
+
+════════════════════════════════════════════════════════════
+Email 4 - Ham (Personal Email)
+════════════════════════════════════════════════════════════
+Subject: Weekend Plans?
+
+Hey Sara,
+
+How's everything? It's been ages!
+
+Are you free this Saturday? Thinking of going to the beach if the weather is good.
+
+Let me know!
+
+Best,
+Ali
+
+
+════════════════════════════════════════════════════════════
+Email 5 - Phishing (PayPal Scam)
+════════════════════════════════════════════════════════════
+Subject: PayPal - Unusual Activity Detected
+
+Hello,
+
+We noticed a login from a new device. If this wasn't you, secure your account now:
+
+https://paypal.com/security/update
+
+Ignore if you recognize this activity.
+
+PayPal Team
+
+
+════════════════════════════════════════════════════════════
+Email 6 - Ham (Work Follow-up)
+════════════════════════════════════════════════════════════
+Subject: Re: Project Files
+
+Thanks for sending the updated designs!
+
+I'll review them today and get back to you with feedback by EOD.
+
+Have a great day!
+
+Regards,
+Layla
+Design Team
+
+
+════════════════════════════════════════════════════════════
+Email 7 - Spam (Fake Invoice)
+════════════════════════════════════════════════════════════
+Subject: Invoice #INV-2025-7843 Overdue
+
+Dear Customer,
+
+Your invoice is overdue. Please pay $487.32 immediately to avoid late fees.
+
+View and pay here: https://payment-portal-online.com/invoice
+
+Thank you,
+Billing Department
+
+
+════════════════════════════════════════════════════════════
+Email 8 - Ham (Birthday Wish)
+════════════════════════════════════════════════════════════
+Subject: Happy Birthday!
+
+Happy Birthday Omar! 🎉
+
+Hope you have an amazing day full of joy and cake!
+
+Let's catch up soon.
+
+Hugs,
+Nour
+
+
+════════════════════════════════════════════════════════════
+Email 9 - Borderline (Marketing but Legit)
+════════════════════════════════════════════════════════════
+Subject: Special Offer Just For You - 30% OFF Everything!
+
+Hi Loyal Customer,
+
+As a thank you for your continued support, enjoy 30% off your next purchase!
+
+Use code: THANKYOU30
+
+Shop now: https://ourshop.com/sale
+
+Valid until end of month.
+
+The Team
+
+
+════════════════════════════════════════════════════════════
+Email 10 - Phishing (Apple ID)
+════════════════════════════════════════════════════════════
+Subject: Your Apple ID has been locked for security reasons
+
+Dear User,
+
+Your Apple ID was used to sign in from a new device.
+
+If this wasn't you, reset your password immediately:
+
+https://appleid.apple.com/recover
+
+Apple Support
